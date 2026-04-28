@@ -1,0 +1,56 @@
+.mongo-analytics {
+    padding: 2rem 0;
+}
+
+.mongo-analytics.embedded {
+    padding: 0;
+}
+
+.mongo-header {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+}
+
+.mongo-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-md);
+    background-color: var(--bg-tertiary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    color: var(--text-primary);
+}
+
+.mongo-connection {
+    margin-top: 0.5rem;
+    color: var(--text-secondary);
+}
+
+.mongo-analytics .badge.ok {
+    background-color: rgba(16, 185, 129, 0.1);
+    border: 1px solid rgba(16, 185, 129, 0.25);
+    color: var(--available-color);
+}
+
+.mongo-analytics .badge.bad {
+    background-color: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.25);
+    color: var(--occupied-color);
+}
+
+.mongo-analytics .filter-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.mongo-analytics .section-title {
+    margin-bottom: 0.75rem;
+}
+

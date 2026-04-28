@@ -1,0 +1,93 @@
+.vehicle-manager {
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.vm-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.add-vehicle-form {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    margin-bottom: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.vehicle-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.vehicle-item {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.vehicle-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(5px);
+}
+
+.vehicle-item.selected {
+    background: rgba(139, 92, 246, 0.2);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.2);
+}
+
+.v-icon {
+    font-size: 1.5rem;
+    color: var(--secondary-color);
+    margin-right: 1rem;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+}
+
+.v-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.v-info strong {
+    font-size: 1.1rem;
+    color: var(--text-primary);
+}
+
+.v-info span {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.v-type-badge {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.8rem;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+    color: var(--text-secondary);
+}
+
+.no-vehicles {
+    text-align: center;
+    color: var(--text-secondary);
+    padding: 2rem;
+    font-style: italic;
+}
